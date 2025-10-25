@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tonos de azul -->
+    <color name="blue_100">#E3F2FD</color>
+    <color name="blue_300">#64B5F6</color>
+    <color name="blue_500">#2196F3</color> <!-- Primario -->
+    <color name="blue_700">#1976D2</color> <!-- Primario oscuro -->
+    <color name="blue_900">#0D47A1</color> <!-- Fondo oscuro -->
+
+    <!-- Neutros -->
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_700">#616161</color>
+
+    <!-- Básicos -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

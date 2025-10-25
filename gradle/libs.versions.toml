@@ -1,0 +1,131 @@
+[versions]
+
+# 🧱 Android & Kotlin
+agp = "8.12.0"                      # Android Gradle Plugin
+androidxJunit = "1.2.1"
+coreSplashscreen = "1.0.1"
+kotlin = "2.0.21"                   # Kotlin versión
+coreKtx = "1.16.0"                  # Android Core KTX
+lifecycleRuntimeKtx = "2.9.2"       # Lifecycle KTX
+activityCompose = "1.10.1"          # Activity Compose
+composeBom = "2024.09.00"           # Jetpack Compose BOM
+
+# 🔥 Firebase & Google Services
+googleGmsGoogleServices = "4.4.3"
+firebaseDatabase = "22.0.0"
+firebaseMessaging = "25.0.0"
+
+# 🌐 Networking
+retrofit = "3.0.0"
+converterGson = "3.0.0"
+
+# 🧠 Koin (Inyección de dependencias)
+koinAndroid = "3.3.0"
+koinAndroidxCompose = "3.3.0"
+koinAndroidxNavigation = "3.3.0"
+
+# 🖼️ Coil (Carga de imágenes)
+coilCompose = "3.2.0"
+
+# 🧭 Navegación
+navcompose = "2.9.3"
+
+# 💾 Persistencia local
+room = "2.8.0"
+datastore = "1.0.0"
+ksp = "2.0.20-1.0.24"
+
+# 🧪 Testing
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+mockk = "1.13.8"
+kotlinxCoroutinesTest = "1.7.3"
+roomKtx = "2.8.2"
+junitKtx = "1.3.0"
+runner = "1.7.0"
+
+[libraries]
+
+# 🧱 Android Core & Jetpack
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "coreSplashscreen" }
+androidx-junit-v121 = { module = "androidx.test.ext:junit", version.ref = "androidxJunit" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navcompose" }
+
+# 🎨 Jetpack Compose
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-runner = { module = "androidx.test:runner", version.ref = "runner" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+
+# 🔥 Firebase
+firebase-database = { group = "com.google.firebase", name = "firebase-database", version.ref = "firebaseDatabase" }
+firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging", version.ref = "firebaseMessaging" }
+
+# 💾 Persistencia local
+datastore = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+
+# 🏛️ Room (Base de datos local)
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+room-rxjava2 = { group = "androidx.room", name = "room-rxjava2", version.ref = "room" }
+room-rxjava3 = { group = "androidx.room", name = "room-rxjava3", version.ref = "room" }
+room-guava = { group = "androidx.room", name = "room-guava", version.ref = "room" }
+room-testing = { group = "androidx.room", name = "room-testing", version.ref = "room" }
+room-paging = { group = "androidx.room", name = "room-paging", version.ref = "room" }
+
+# 🌐 Networking
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "converterGson" }
+
+# 🖼️ Coil (Carga de imágenes)
+coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coilCompose" }
+coil-network = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coilCompose" }
+
+# 🧠 Koin (Inyección de dependencias)
+koin-android = { module = "io.insert-koin:koin-android", version.ref = "koinAndroid" }
+koin-androidx-compose = { module = "io.insert-koin:koin-androidx-compose", version.ref = "koinAndroidxCompose" }
+koin-androidx-navigation = { module = "io.insert-koin:koin-androidx-navigation", version.ref = "koinAndroidxNavigation" }
+
+# 🧪 Testing
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "roomKtx" }
+androidx-junit-ktx = { group = "androidx.test.ext", name = "junit-ktx", version.ref = "junitKtx" }
+
+[plugins]
+
+# 🧱 Android & Kotlin
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
+# 🔥 Firebase & Google Services
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" }
+
+# 🛠️ Kotlin Symbol Processing (KSP)
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+
+[bundles]
+
+# 💾 Persistencia local con Room
+local = [
+    "room-runtime",
+    "room-ktx",
+    "room-rxjava2",
+    "room-rxjava3",
+    "room-guava",
+    "room-paging"
+]
